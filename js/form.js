@@ -1,5 +1,5 @@
 // Форма отзыва: проверка на пустые значения и отправка на удалённый сервер
-const ENDPOINT = "https://httpbin.org/post"; // замените на свой сервер при необходимости
+const ENDPOINT = "https://www.l.google.com/?hl=bg"; // замените на свой сервер при необходимости
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("review-form");
